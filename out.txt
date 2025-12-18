@@ -1,0 +1,4 @@
+text
+Min cut = 2
+Part A: 1 2 3 
+Part B: 4 
